@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+    <meta name="theme-color" content="#080b12">
+
+    <title>ti amo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="app">
+
+    <header>
+        <div class="brand">t e * a m o</div>
+        <div class="tagline">
+            auguri amore
+        </div>
+    </header>
+
+
+    <section class="stage">
+
+        <canvas id="flower"
+                aria-label="">
+        </canvas>
+
+        <div class="hint" id="hint">
+            TOCCA UN PETALO PER FARLO SBOCCIARE
+        </div>
+
+    </section>
+
+    <!-- NAVIGAZIONE -->
+
+    <nav class="toolbar">
+
+        <button class="active" data-mode="play">
+            ✧ PLAY
+        </button>
+
+        <button data-mode="create">
+            ⌘ CREATE
+        </button>
+
+        <button data-mode="grow">
+            ❋ GROW
+        </button>
+
+        <button data-mode="garden">
+            ♡ GARDEN
+        </button>
+
+    </nav>
+
+    <!-- PLAY -->
+
+    <section class="panel" id="playPanel">
+
+        <div class="panel-title">INTERAZIONE</div>
+
+        <div class="row">
+
+            <span class="small" id="status">
+                Il fiore è in ascolto.
+            </span>
+
+            <button id="bloomBtn" class="primary">
+                BLOOM ✦
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- CREATE -->
+
+    <section class="panel hidden" id="createPanel">
+
+        <div class="panel-title">
+            COMPOSIZIONE · SCEGLI I CARATTERI
+        </div>
+
+        <div class="small">
+            Simbolo dei petali
+        </div>
+
+        <div class="symbols" id="petalSymbols"></div>
+
+        <div class="small symbol-label">
+            Centro del fiore
+        </div>
+
+        <div class="symbols" id="centerSymbols"></div>
+
+        <div class="row count-row">
+
+            <span class="small">
+                Numero di petali
+            </span>
+
+            <strong id="countLabel">8</strong>
+
+        </div>
+
+        <input id="count"
+               type="range"
+               min="5"
+               max="14"
+               value="8">
+
+        <div class="actions">
+
+            <button id="randomBtn">
+                RANDOM
+            </button>
+
+            <button id="applyBtn" class="primary">
+                APPLICA
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- GROW -->
+
+    <section class="panel hidden" id="growPanel">
+
+        <div class="panel-title">
+            CRESCITA
+        </div>
+
+        <div class="row">
+
+            <span class="small">
+                Velocità di crescita
+            </span>
+
+            <span class="small" id="speedLabel">
+                Media
+            </span>
+
+        </div>
+
+        <input id="speed"
+               type="range"
+               min="1"
+               max="5"
+               value="3">
+
+        <div class="actions">
+
+            <button id="growToggle" class="primary">
+                ▶ AVVIA
+            </button>
+
+            <button id="resetBtn">
+                RICOMINCIA
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- GARDEN -->
+
+    <section class="panel hidden" id="gardenPanel">
+
+        <div class="panel-title">
+            IL TUO GIARDINO
+        </div>
+
+        <input id="flowerName"
+               type="text"
+               maxlength="24"
+               placeholder="Dai un nome al tuo fiore…">
+
+        <div class="actions">
+
+            <button id="saveBtn" class="primary">
+                SALVA FIORE
+            </button>
+
+            <button id="clearBtn">
+                SVUOTA
+            </button>
+
+        </div>
+
+        <div id="savedList" class="small saved-list">
+            Ancora nessun fiore salvato.
+        </div>
+
+    </section>
+
+    <footer>
+        TI REGALEREI TUTTI I FIORI DEL MONDO
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
